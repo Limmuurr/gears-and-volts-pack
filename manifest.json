@@ -4,14 +4,18 @@
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
  "server": "107.161.154.240:25588",
- "generated": "2026-11-26T18:33:56.060Z",
- "pack_version": 1,
+ "generated": "2026-11-26T18:42:02.509Z",
+ "pack_version": 2,
  "changes": {
-  "added": [],
-  "removed": [],
+  "added": [
+   "chessmate-1.0.0.jar"
+  ],
+  "removed": [
+   "createskys-0.1.0.jar"
+  ],
   "updated": []
  },
- "changes_date": "2026-11-26T18:33:56.061Z",
+ "changes_date": "2026-11-26T18:42:02.510Z",
  "remove_unknown": true,
  "clean_dirs": [
   "mods"
@@ -133,6 +137,13 @@
    "source": "modrinth",
    "project_id": "joEfVgkn",
    "title": "Carry On 2.2.6"
+  },
+  {
+   "path": "mods/chessmate-1.0.0.jar",
+   "sha1": "849c877f3790adbbe1f13882b2ec8465b0ff13f5",
+   "size": 84852,
+   "url": "https://raw.githubusercontent.com/Limmuurr/gears-and-volts-pack/main/files/mods/chessmate-1.0.0.jar",
+   "source": "github"
   },
   {
    "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
@@ -311,13 +322,6 @@
    "source": "modrinth",
    "project_id": "ResbpANg",
    "title": "[NeoForge] Create Ore Excavation 1.21-1.6.8"
-  },
-  {
-   "path": "mods/createskys-0.1.0.jar",
-   "sha1": "4096d1f79b89c20dc828d0833739e9400e6e955a",
-   "size": 108544,
-   "url": "https://raw.githubusercontent.com/Limmuurr/gears-and-volts-pack/main/files/mods/createskys-0.1.0.jar",
-   "source": "github"
   },
   {
    "path": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
