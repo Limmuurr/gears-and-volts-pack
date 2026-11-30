@@ -4,18 +4,17 @@
  "minecraft": "1.21.1",
  "neoforge": "21.1.265",
  "server": "107.161.154.240:25588",
- "generated": "2026-11-26T18:42:02.509Z",
- "pack_version": 2,
+ "generated": "2026-11-30T16:55:58.326Z",
+ "pack_version": 3,
  "changes": {
   "added": [
-   "chessmate-1.0.0.jar"
+   "Create: Blocks & Bogies 1.0.8 | NeoForge | 1.21.1",
+   "Steam 'n' Rails Neoforge 0.3.0-beta.2+neoforge-mc1.21.1"
   ],
-  "removed": [
-   "createskys-0.1.0.jar"
-  ],
+  "removed": [],
   "updated": []
  },
- "changes_date": "2026-11-26T18:42:02.510Z",
+ "changes_date": "2026-11-30T16:55:58.336Z",
  "remove_unknown": true,
  "clean_dirs": [
   "mods"
@@ -198,6 +197,15 @@
    "source": "modrinth",
    "project_id": "ix1qq8Ux",
    "title": "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar"
+  },
+  {
+   "path": "mods/create_bb-1.0.8-1.21.1.jar",
+   "sha1": "59220d82cf962773e26778fc24c454e761368092",
+   "size": 2618795,
+   "url": "https://cdn.modrinth.com/data/j4ARnQwY/versions/nC19ZMKK/create_bb-1.0.8-1.21.1.jar",
+   "source": "modrinth",
+   "project_id": "j4ARnQwY",
+   "title": "Create: Blocks & Bogies 1.0.8 | NeoForge | 1.21.1"
   },
   {
    "path": "mods/create_connected-1.3.3-mc1.21.1.jar",
@@ -655,6 +663,15 @@
    "source": "modrinth",
    "project_id": "tagwiZkJ",
    "title": "polymorph-neoforge-1.2.0+1.21.1"
+  },
+  {
+   "path": "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+   "sha1": "82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4",
+   "size": 18728584,
+   "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/czVeSmZo/railways-0.3.0-beta.2%2Bneoforge-mc1.21.1.jar",
+   "source": "modrinth",
+   "project_id": "L3Jv0QZI",
+   "title": "Steam 'n' Rails Neoforge 0.3.0-beta.2+neoforge-mc1.21.1"
   },
   {
    "path": "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
